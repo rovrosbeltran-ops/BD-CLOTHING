@@ -1,0 +1,31 @@
+/* ==========================================================
+   BD Clothing: about page (css/about.css)
+   ========================================================== */
+
+.values, .chips, .contact-list { list-style: none; padding: 0; }
+
+/* ==========================================================
+   ABOUT
+   ========================================================== */
+
+main > section:first-child > h2 + p:not(:only-of-type) { color: var(--bone); font-size: 1.25rem; line-height: 1.55; }
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.75rem;
+}
+.values li {
+  padding-top: 1rem;
+  border-top: 3px solid var(--tag);
+  color: var(--mute);
+}
+.values strong {
+  display: block;
+  margin-bottom: .35rem;
+  color: var(--bone);
+  font: 800 1.2rem/1.2 var(--display);
+  font-stretch: 112%;
+  letter-spacing: -.01em;
+}
+

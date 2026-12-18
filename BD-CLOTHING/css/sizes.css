@@ -1,0 +1,80 @@
+/* ==========================================================
+   BD Clothing: size guide page (css/sizes.css)
+   ========================================================== */
+
+/* ==========================================================
+   SIZE GUIDE
+   ========================================================== */
+
+.page-sizes table {
+  width: min(100%, 38rem);
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.page-sizes th,
+.page-sizes td {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+.page-sizes th {
+  background: rgba(255, 255, 255, .04);
+  color: var(--mute);
+  font-size: .9rem;
+  font-weight: 600;
+}
+.page-sizes tr:last-child td { border-bottom: 0; }
+.page-sizes td:first-child {
+  font: 900 1.5rem/1 var(--display);
+  font-stretch: 125%;
+}
+.page-sizes tr:hover td { background: rgba(255, 255, 255, .03); }
+.page-sizes table + p { margin-top: .9rem; }
+
+/* ==========================================================
+   STEPS (How to Order, How to Measure): a real sequence
+   ========================================================== */
+
+main ol {
+  list-style: none;
+  padding: 0;
+  counter-reset: step;
+  display: grid;
+  gap: .75rem;
+  max-width: 46rem;
+  margin-bottom: 1.5rem;
+}
+main ol > li {
+  position: relative;
+  counter-increment: step;
+  padding: 1.15rem 1.4rem 1.15rem 4.75rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+main ol > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 1.5rem;
+  top: 50%;
+  translate: 0 -50%;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--tag);
+  font: 900 2.25rem/1 var(--display);
+  font-stretch: 125%;
+}
+
+
+/* readable over the background image */
+.page-sizes table, main ol > li { background: rgba(14, 16, 24, .72); }
+
+@media (max-width: 40rem) {
+  main ol > li { padding-left: 4.1rem; }
+  main ol > li::before { left: 1.2rem; }
+}
